@@ -1,3 +1,6 @@
+> **Personal fork of [klusekP/SensusCarPlay](https://github.com/klusekP/SensusCarPlay).** Changed on 2026-12-30: `spappstore.json` offers only
+> 1.0.17-beta and 1.0.16-beta. The packages themselves are the author's, unchanged. For the newest version and for help, use the original.
+
 # SensusCarPlay
 
 An independent CarPlay receiver for Volvo Sensus IHU 3.2: CarPlay on the centre screen and a separate map on the driver display. Package 0x000000E9. This is an unofficial project, not affiliated with Volvo or Apple, and you use it at your own risk. **Working in the car: the picture on the centre screen and touch, the map with route information on the driver display without flicker, music, Siri and phone calls.** In Homebrew, add `klusekP/SensusCarPlay`.

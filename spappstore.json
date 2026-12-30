@@ -1,142 +1,33 @@
 {
-  "format": 1,
-  "name": "SensusCarPlay",
-  "apps": [
+ "format": 1,
+ "name": "SensusCarPlay (pepen11)",
+ "discoverable": false,
+ "apps": [
+  {
+   "id": "0x000000E9",
+   "name": "SensusCarPlay",
+   "version": "1.0.17-beta",
+   "versionCode": 56,
+   "summary": "CarPlay on the whole centre screen and the map on the driver display. Based on LIVI.",
+   "author": "SensusPlay",
+   "url": "packages/0x000000E9-1.0.17-beta.zip",
+   "size": 341678,
+   "sha256": "a334b3c20042dc34422697e9d41242021b5edf2f4ac10447af821516bcb14e50",
+   "ihu": [
+    "3.2"
+   ],
+   "versions": [
     {
-      "id": "0x000000E9",
-      "name": "SensusCarPlay",
-      "version": "1.0.18-beta",
-      "versionCode": 62,
-      "summary": "CarPlay on the whole centre screen and the map on the driver display. Based on LIVI.",
-      "author": "SensusPlay",
-      "url": "packages/0x000000E9-1.0.18-beta.zip",
-      "size": 350417,
-      "sha256": "033b3ab0f0a04cc38ca3bb8df3f029baa9a43d693b130d529fa8900fea6b32ac",
-      "ihu": [
-        "3.2"
-      ],
-      "versions": [
-        {
-          "version": "1.0.17-beta",
-          "versionCode": 56,
-          "url": "packages/0x000000E9-1.0.17-beta.zip",
-          "size": 341678,
-          "sha256": "a334b3c20042dc34422697e9d41242021b5edf2f4ac10447af821516bcb14e50",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.16-beta",
-          "versionCode": 55,
-          "url": "packages/0x000000E9-1.0.16-beta.zip",
-          "size": 339722,
-          "sha256": "d8c8c3663bf61d6ca969e079491fdcf522b79d6ee8ca41cf70e802c9395ad991",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.15-beta",
-          "versionCode": 54,
-          "url": "packages/0x000000E9-1.0.15-beta.zip",
-          "size": 340489,
-          "sha256": "1d702d13ba27e7b366668bcdf8dd9a24495d331df90db1ba9786675b3d1768c8",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.13-beta",
-          "versionCode": 52,
-          "url": "packages/0x000000E9-1.0.13-beta.zip",
-          "size": 333554,
-          "sha256": "18db2f09ff441376d8c19022d0d9a4b3bfd3583fcd1f3cbfbee1b05bfc1d9d64",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.12-beta",
-          "versionCode": 51,
-          "url": "packages/0x000000E9-1.0.12-beta.zip",
-          "size": 332649,
-          "sha256": "a8ead1444f16594ec784f5bc1916a518798d1d77e76917b9708f3275f9877047",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.11-beta",
-          "versionCode": 50,
-          "url": "packages/0x000000E9-1.0.11-beta.zip",
-          "size": 325866,
-          "sha256": "4924cd6cb1ecb77ead489b01555c5b67a0e0c12b64192765483690c5652c01f8",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.10-beta",
-          "versionCode": 49,
-          "url": "packages/0x000000E9-1.0.10-beta.zip",
-          "size": 308306,
-          "sha256": "53c2f7805babb1da7280524a80c543339dc63a12893d6982373233db9df441ba",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.9-beta",
-          "versionCode": 48,
-          "url": "packages/0x000000E9-1.0.9-beta.zip",
-          "size": 307174,
-          "sha256": "0fd346a2997be82587c48b4ee7aac76b4c7058313779a88f47db1ab95388559f",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.8-beta",
-          "versionCode": 47,
-          "url": "packages/0x000000E9-1.0.8-beta.zip",
-          "size": 304149,
-          "sha256": "8ca043d3190360136329a5bcab889c22c7a0115862b126b6cde4ee796eaadad8",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.7-beta",
-          "versionCode": 46,
-          "url": "packages/0x000000E9-1.0.7-beta.zip",
-          "size": 298234,
-          "sha256": "840b534994881f550e4855e64a58dbce0f31b8560dc7cdbc335b699e148f1b97",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.6-beta",
-          "versionCode": 45,
-          "url": "packages/0x000000E9-1.0.6-beta.zip",
-          "size": 297414,
-          "sha256": "c3f6d5f17362345e23e1e419b3f1268655b0e1c3efe402eb073e9d89e0889bf5",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.0.5-beta",
-          "versionCode": 44,
-          "url": "packages/0x000000E9-1.0.5-beta.zip",
-          "size": 296672,
-          "sha256": "13d39a711c79e5ba3a94925ba25b71c8ad60a7935414d62e0ccfb94638fd3f0f",
-          "ihu": [
-            "3.2"
-          ]
-        }
-      ]
+     "version": "1.0.16-beta",
+     "versionCode": 55,
+     "url": "packages/0x000000E9-1.0.16-beta.zip",
+     "size": 339722,
+     "sha256": "d8c8c3663bf61d6ca969e079491fdcf522b79d6ee8ca41cf70e802c9395ad991",
+     "ihu": [
+      "3.2"
+     ]
     }
-  ]
+   ]
+  }
+ ]
 }
